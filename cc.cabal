@@ -62,7 +62,7 @@ library
     exposed-modules:  Core
 
     -- Modules included in this library but not exported.
-    other-modules:    L1, L0, Shared
+    other-modules: L0, L1, Shared, T01
 
     -- LANGUAGE extensions used by modules in this package.
     -- other-extensions:
@@ -84,7 +84,7 @@ executable cc
     main-is:          Main.hs
 
     -- Modules included in this executable, other than Main.
-    -- other-modules:
+    other-modules:    Reader
 
     -- LANGUAGE extensions used by modules in this package.
     -- other-extensions:
@@ -92,7 +92,9 @@ executable cc
     -- Other library packages from which modules are imported.
     build-depends:
         base ^>=4.20.2.0,
-        cc
+        cc,
+        megaparsec ^>=9.7,
+        pretty-show ^>=1.10
 
     -- Directories containing source files.
     hs-source-dirs:   app
