@@ -1,4 +1,4 @@
-module L0 () where
+module L0 (L0(..)) where
 
 import Shared
 

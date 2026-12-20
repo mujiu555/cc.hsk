@@ -1,4 +1,4 @@
-module Shared (Name, Atom) where
+module Shared (Name, Atom(..)) where
 
 type Name = String
 

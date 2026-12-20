@@ -1,4 +1,4 @@
-module L1 () where
+module L1 (L1(..), Type(..), Bind(..), Define(..), Pattern(..)) where
 
 import Shared
 
